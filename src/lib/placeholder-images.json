@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "oswaldo-profile",
+      "description": "Foto de perfil de Oswaldo Acosta",
+      "imageUrl": "https://i.ibb.co/36x6Dkx/Whats-App-Image-2026-01-29-at-3-48-09-PM.jpg",
+      "imageHint": "professional portrait"
+    },
+    {
+      "id": "mindhub-quiz-app",
+      "description": "Captura de pantalla de la aplicación de quiz",
+      "imageUrl": "https://i.ibb.co/7d3vkQ6J/Captura-de-pantalla-2026-01-30-140742.jpg",
+      "imageHint": "quiz application"
+    },
+    {
+      "id": "antares-digital",
+      "description": "Captura de pantalla de la página de Antares Digital",
+      "imageUrl": "https://i.ibb.co/9HB1M7GB/Captura-de-pantalla-2026-01-30-141113.jpg",
+      "imageHint": "website design"
+    },
+    {
+      "id": "billing-system",
+      "description": "Captura de pantalla del sistema de facturación",
+      "imageUrl": "https://i.ibb.co/9HJgMf0y/Captura-de-pantalla-2026-01-30-141329.jpg",
+      "imageHint": "dashboard interface"
+    }
+  ]
+}
